@@ -1,0 +1,11 @@
+使用onnxruntime实现edgesam进行推理
+
+包含c++和python版本的实现
+
+案件功能：
+p : point mode
+b : box mode
+left click  : positive point
+right click : negative point
+c : clear
+q : quit
